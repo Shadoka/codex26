@@ -1,0 +1,8 @@
+greeting-prefix: "Hello, "
+
+app:
+  name: codex-app
+
+vault:
+  url: http://localhost:8200
+  token: hvs.Pav6dGIyLCXwlqS2f0ENKf8w
